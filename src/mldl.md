@@ -25,3 +25,4 @@
 - [Ilya Sutskever's Reading List](https://arc.net/folder/D0472A20-9C20-4D3F-B145-D2865C0A9FEE)
 - [The Pragmatic Programmer for Machine Learning](https://ppml.dev/)
 - [The Little Book of Deep Learning](https://fleuret.org/francois/lbdl.html)
+- [MCP Explained](https://mcp-explained.com/)
