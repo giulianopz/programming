@@ -21,3 +21,4 @@
 - [(t,i,x,y) => "creative code golfing"](https://tixy.land/)
 - [loadmo.re](https://loadmo.re/)
 - [Website Spec](https://specification.website/)
+- [UI style guides](https://aresluna.org/ui-style-guides/)
